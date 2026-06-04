@@ -1,0 +1,29 @@
+# Phase 1.3 Authentication Implementation Tasks
+
+- [x] 1. Core Config & Types
+  - [x] `src/config/env.ts`
+  - [x] `src/types/user.types.ts`
+  - [x] `src/types/auth.types.ts`
+- [x] 2. Secure Store & Global API
+  - [x] `src/services/storage/secureStore.ts`
+  - [x] `src/services/api/axios.ts`
+  - [x] `src/services/api/user.api.ts`
+  - [x] `src/services/api/doctor.api.ts`
+- [x] 3. Redux Store Setup
+  - [x] `src/store/slices/authSlice.ts`
+  - [x] `src/store/index.ts`
+- [x] 4. Auth Feature (Domain)
+  - [x] `src/features/auth/schemas/auth.schema.ts`
+  - [x] `src/features/auth/services/auth.service.ts`
+  - [x] `src/features/auth/hooks/useAuth.ts`
+  - [x] `src/features/auth/screens/LoginScreen.tsx`
+  - [x] `src/features/auth/screens/OtpScreen.tsx`
+- [x] 5. Expo Router Setup (Role-based)
+  - [x] `src/app/_layout.tsx` (Providers + Guards)
+  - [x] `src/app/(auth)/_layout.tsx`
+  - [x] `src/app/(auth)/login.tsx`
+  - [x] `src/app/(auth)/otp.tsx`
+  - [x] `src/app/(main)/_layout.tsx`
+  - [x] `src/app/(admin)/_layout.tsx`
+  - [x] `src/app/(doctor)/_layout.tsx`
+- [x] 6. Final Code Verification & Walkthrough
